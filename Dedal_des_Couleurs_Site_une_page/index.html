@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip-link" href="#accueil">Aller au contenu</a>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
 
 <header class="site-header">
   <a class="brand" href="#accueil" aria-label="Dédal des Couleurs – accueil">
@@ -27,7 +27,7 @@
   </nav>
 </header>
 
-<main>
+<main id="contenu" tabindex="-1">
 
 <!-- ===================== ACCUEIL ===================== -->
 <section class="hero section--dark on-dark" id="accueil" aria-labelledby="titre-hero">
@@ -48,7 +48,7 @@
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="marquee-track"><div class="marquee-group"><span>Soutine</span><i></i><span>Modigliani</span><i></i><span>Monet</span><i></i><span>Pascin</span><i></i><span>Munch</span><i></i></div><div class="marquee-group"><span>Soutine</span><i></i><span>Modigliani</span><i></i><span>Monet</span><i></i><span>Pascin</span><i></i><span>Munch</span><i></i></div></div></div>
+<div class="marquee"><input class="sr-only" type="checkbox" id="pause-bandeau" aria-label="Mettre en pause le bandeau défilant"><label class="pause-label" for="pause-bandeau"><span class="t-pause">Pause</span><span class="t-play">Lecture</span></label><div class="marquee-track" aria-hidden="true"><div class="marquee-group"><span>Soutine</span><i></i><span>Modigliani</span><i></i><span>Monet</span><i></i><span>Pascin</span><i></i><span>Munch</span><i></i></div><div class="marquee-group"><span>Soutine</span><i></i><span>Modigliani</span><i></i><span>Monet</span><i></i><span>Pascin</span><i></i><span>Munch</span><i></i></div></div></div>
 
 <!-- ===================== LA GALERIE ===================== -->
 <section class="hero hero--page hero--long section--dark on-dark" id="galerie" aria-labelledby="titre-galerie">
@@ -72,7 +72,7 @@
       <div class="visit-box">
         <h3 class="name">Venir à la galerie</h3>
         <address>
-          <span>Galerie Dédal des Couleurs, Nice, France</span>
+          <span>Galerie Dédal des Couleurs, Paris, France</span>
           <a href="tel:+33163458556">Nous appeler</a>
           <a href="mailto:dedal@gmail.com">dedal@gmail.com</a>
         </address>
@@ -108,12 +108,12 @@
   <p class="lead">Peintures expressionnistes présentées à la galerie. Une œuvre vous intéresse ? Demandez-nous des informations.</p>
 </section>
 
-<div class="collection">
+<div class="collection"><fieldset class="filters-set"><legend class="sr-only">Filtrer les œuvres par artiste</legend>
   <input class="f-radio sr-only" type="radio" name="artiste" id="f-tous" checked><input class="f-radio sr-only" type="radio" name="artiste" id="f-soutine"><input class="f-radio sr-only" type="radio" name="artiste" id="f-modigliani"><input class="f-radio sr-only" type="radio" name="artiste" id="f-monet"><input class="f-radio sr-only" type="radio" name="artiste" id="f-pascin"><input class="f-radio sr-only" type="radio" name="artiste" id="f-munch">
   <div class="filters-bar">
-    <div class="filters" role="radiogroup" aria-label="Filtrer par artiste"><label for="f-tous">Tous</label><label for="f-soutine">Soutine</label><label for="f-modigliani">Modigliani</label><label for="f-monet">Monet</label><label for="f-pascin">Pascin</label><label for="f-munch">Munch</label></div>
+    <div class="filters"><label for="f-tous">Tous</label><label for="f-soutine">Soutine</label><label for="f-modigliani">Modigliani</label><label for="f-monet">Monet</label><label for="f-pascin">Pascin</label><label for="f-munch">Munch</label></div>
     <p class="count" aria-live="polite"><span class="c6">6 œuvres affichées</span><span class="c1">1 œuvre affichée</span><span class="c2">2 œuvres affichées</span></p>
-  </div>
+  </div></fieldset>
   <div class="catalogue">
     <ul class="cards cards--catalogue">
       <li class="a-soutine">
@@ -250,7 +250,7 @@
       <img class="brand-logo" src="images/logo-cd.jpg" alt="" width="44" height="44">
       <span><span class="brand-name">Dédal</span><span class="brand-sub">des couleurs</span></span>
     </a>
-      <p>Galerie d'art à Nice.</p>
+      <p>Galerie d'art à Paris.</p>
     </div>
     <nav aria-label="Pied de page">
       <h2>Navigation</h2>
@@ -264,7 +264,7 @@
     <div>
       <h2>Contact</h2>
       <address>
-        <span>Galerie Dédal des Couleurs<br>Nice, France</span>
+        <span>Galerie Dédal des Couleurs<br>Paris, France</span>
         <a href="tel:+33163458556">Nous appeler</a>
         <a href="mailto:dedal@gmail.com">dedal@gmail.com</a>
       </address>
@@ -277,8 +277,22 @@
   </div>
   <div class="footer-bottom">
     <span>© 2026 Dédal des Couleurs</span>
-    <a href="#">Mentions légales</a>
+    <a href="#mentions-legales">Mentions légales</a>
   </div>
 </footer>
+
+<section class="section section--cream" id="mentions-legales" aria-labelledby="titre-mentions">
+  <h2 class="h-m" id="titre-mentions">Mentions légales</h2>
+  <div class="legal">
+    <h3 class="name">Éditeur du site</h3>
+    <p>Galerie Dédal des Couleurs – Paul Dechewsky<br>SIRET : 212 657 548 54069<br>E-mail : <a href="mailto:dedal@gmail.com">dedal@gmail.com</a></p>
+    <h3 class="name">Hébergeur</h3>
+    <p>Atelier Web Hébergement SAS<br>8 passage des Couleurs, 75010 Paris<br>E-mail : contact@atelier-web-hebergement.example</p>
+    <h3 class="name">Données personnelles</h3>
+    <p>Le prénom, le nom et l'adresse e-mail saisis dans le formulaire servent uniquement à envoyer les actualités de la galerie. Vous pouvez demander l'accès, la rectification ou la suppression de ces données, ou vous désinscrire, en écrivant à dedal@gmail.com.</p>
+    <h3 class="name">Images</h3>
+    <p>Les œuvres présentées sont d'artistes dont les droits d'auteur sont expirés (domaine public). Le portrait du fondateur est utilisé avec son accord.</p>
+  </div>
+</section>
 </body>
 </html>
